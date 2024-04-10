@@ -6,9 +6,9 @@ The project begins with a simple data application written in Java using Spring a
 
 Each step's page is associated with a branch in this repository.  Participants can check out the associated branch or follow the steps to make changes to their applications.
 
-Step 1:  Creating the Basic GraphQL Schema
-Step 2:  Add Data Queries
-Step 3:  Add Data Relationships
-Step 4:  Using `Enums`
-Step 5:  Adding Mutations
-Step 6:  Handling Errors
+* Step 1:  Creating the Basic GraphQL Schema
+* Step 2:  Add Data Queries
+* Step 3:  Add Data Relationships
+* Step 4:  Using `Enums`
+* Step 5:  Adding Mutations
+* Step 6:  Handling Errors
