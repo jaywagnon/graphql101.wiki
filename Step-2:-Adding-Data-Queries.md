@@ -58,7 +58,8 @@ As before, we create a controller with annotated methods to resolve each query.
 @Controller
 @RequiredArgsConstructor
 public class AuthorsResolver {
-    private final AuthorService authorService;
+
+   private final AuthorService authorService;
 
     @QueryMapping
     public List<Author> getAuthors() { return authorService.getAll(); }
@@ -73,7 +74,8 @@ public class AuthorsResolver {
 @Controller
 @RequiredArgsConstructor
 public class BooksResolver {
-    private final BookService bookService;
+
+   private final BookService bookService;
 
     @QueryMapping
     public List<Book> getBooks() { return bookService.getAll(); }
