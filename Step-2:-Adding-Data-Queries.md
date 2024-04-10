@@ -137,3 +137,7 @@ The result should be a `200 - OK` response with the following JSON payload (trim
     }
 }
 ```
+
+### Requesting queries with inputs
+
+TODO
